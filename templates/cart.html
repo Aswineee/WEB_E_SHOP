@@ -1,0 +1,12 @@
+{% extends 'header.html' %}
+{% block content %}
+    {% if messages %}
+        <ul>
+            {% for message in messages %}
+                <li text-align-last: right ; class="{{ message.tags }}">{{ message }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        {% include 'cart_container.html' %}
+    {% endif %}
+{% endblock content %}

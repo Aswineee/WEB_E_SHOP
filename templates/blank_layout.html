@@ -1,0 +1,123 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANvaLAN | Ecommerce Website</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Bootstrap CSS -->
+     <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+     <!-- Bootstrap JS (including jQuery and Popper.js) -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</head>
+
+<body>
+    <div class="header">
+        <div class="container">
+           {% include 'menu.html' %}
+           {% block banner%}
+           {% endblock banner%}
+        </div>
+    </div>
+    <div>
+    {% block content %}        
+   
+
+    {% endblock content %}
+    </div>
+    <!-- Footer -->
+
+ 
+    {% comment %} <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <div class="app-logo">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="{% static 'images/logofooter.png' %}">
+                    <p>Our  purpose is to provide customers with high-quality, stylish products that reflect enduring fashion trends, ensuring they feel confident and elegant in their everyday lives or special occasions.</p>
+                </div>
+                <div class="footer-col-4">
+                </div>
+            </div>
+            <hr>
+        </div>
+    </div>  {% endcomment %}
+
+
+     <div class="footer">
+        <div class="container">
+            <div id="footerCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- First Slide: Image -->
+                    <div class="carousel-item active">
+                        <div class="footer-col-2 text-center">
+                            <img src="{% static 'images/logonew.png' %}" class="d-block w-100" alt="Footer Logo">
+                        </div>
+                    </div>
+    
+                    <!-- Second Slide: Text -->
+                    <div class="carousel-item">
+                        <div class="footer-col-2 text-center">
+                            <p class="d-block w-100">
+                                Our purpose is to provide customers with high-quality, stylish products that reflect enduring fashion trends, ensuring they feel confident and elegant in their everyday lives or special occasions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="footerCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+    
+                <!-- Controls for Carousel -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#footerCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#footerCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+            <hr>
+        </div>
+    </div>
+    <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap JS (for carousel functionality) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script> 
+
+    
+
+
+    <!-- javascript -->
+
+    <script>
+        var MenuItems = document.getElementById("MenuItems");
+        MenuItems.style.maxHeight = "0px";
+        function menutoggle() {
+            if (MenuItems.style.maxHeight == "0px") {
+                MenuItems.style.maxHeight = "200px"
+            }
+            else {
+                MenuItems.style.maxHeight = "0px"
+            }
+        }
+    </script>
+    {% block extra_scripts %}
+    
+    {% endblock %}
+</body>
+
+</html>
+

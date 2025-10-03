@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reviews</title>
+</head>
+<body>
+    <h1>Reviews</h1>
+    <h3>it was the place of entering Customer Reviews<h3>
+    <ul>
+        {% for review in reviews %}
+        <li>{{ review.product.name }}: {{ review.rating }} stars - "{{ review.comment }}"</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
